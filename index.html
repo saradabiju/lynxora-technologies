@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lynxora Technologies Pvt. Ltd</title>
+  <meta name="description" content="Lynxora Technologies Pvt. Ltd – AI, Data Analytics, and Research Collaboration bridging India and Japan." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #0b0f14;
+      --bg-card: #121826;
+      --primary: #00aaff;
+      --text-main: #e6eaf0;
+      --text-muted: #9aa4b2;
+      --accent: #1f9cff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      padding: 24px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      background: rgba(11,15,20,0.9);
+      backdrop-filter: blur(6px);
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      margin-left: 28px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    nav a:hover { color: var(--primary); }
+
+    section {
+      padding: 100px 80px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 60px;
+    }
+
+    .hero h2 {
+      font-size: 44px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .hero span { color: var(--primary); }
+
+    .hero p {
+      margin-top: 24px;
+      color: var(--text-muted);
+      font-size: 17px;
+      max-width: 520px;
+    }
+
+    .hero .cta {
+      margin-top: 36px;
+      display: inline-block;
+      padding: 14px 32px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      padding: 32px;
+      border-radius: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover { transform: translateY(-6px); }
+
+    .card h3 {
+      margin-bottom: 14px;
+      font-size: 18px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .section-title {
+      margin-bottom: 60px;
+      text-align: center;
+    }
+
+    .section-title h2 {
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: auto;
+    }
+
+    footer {
+      padding: 60px 80px;
+      background: #080b10;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    footer p { color: var(--text-muted); font-size: 14px; }
+
+    .copyright {
+      text-align: center;
+      padding: 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+      background: #05070b;
+    }
+
+    @media(max-width: 900px) {
+      header, section, footer { padding: 60px 24px; }
+      .hero { grid-template-columns: 1fr; }
+      header { flex-direction: column; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+	
+    <img src="LynxLogo.png" height=100 width=150 alt="Lynxora Technologies Logo">
+    <h1>LYNXORA Technologies</h1>
+  
+
+   <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Intelligent Systems.<br><span>Insight‑Driven Futures.</span></h2>
+    <p>
+      Lynxora Technologies Pvt. Ltd is a research‑driven technology company specializing in Artificial Intelligence, data analytics, and advanced IT solutions, with a strong vision to enable India–Japan collaboration.
+    </p>
+    <a class="cta" href="#contact">Collaborate With Us</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h2>About Lynxora</h2>
+    <p>
+      Inspired by the lynx—symbol of clarity, precision, and intelligence—Lynxora stands for deep insight, responsible AI, and research excellence.
+    </p>
+  </div>
+
+  <div class="card-grid">
+    <div class="card">
+      <h3>Our Vision</h3>
+      <p>To build intelligent, ethical, and scalable AI systems that empower research, enterprises, and society.</p>
+    </div>
+    <div class="card">
+      <h3>Our Mission</h3>
+      <p>To bridge advanced research and real‑world impact through AI, analytics, and cross‑border collaboration.</p>
+    </div>
+    <div class="card">
+      <h3>Our Values</h3>
+      <p>Integrity, research rigor, innovation with purpose, and global collaboration.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-title">
+    <h2>Technology Services</h2>
+    <p>End‑to‑end intelligent solutions designed for data‑driven organizations.</p>
+  </div>
+
+  <div class="card-grid">
+    <div class="card"><h3>AI & Machine Learning</h3><p>Predictive models, NLP systems, generative AI, and decision intelligence.</p></div>
+    <div class="card"><h3>Data Analytics</h3><p>Advanced analytics, dashboards, data engineering, and insights at scale.</p></div>
+    <div class="card"><h3>IT & Digital Solutions</h3><p>Custom software, cloud solutions, system integration, and automation.</p></div>
+    <div class="card"><h3>Research Collaboration</h3><p>Joint research projects with academic and industrial partners in Japan and India.</p></div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="section-title">
+    <h2>Research & Innovation</h2>
+    <p>
+      Lynxora actively engages in interdisciplinary research in AI, human‑centric computing, learning systems, and responsible technology.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <h2>Contact Us</h2>
+    <p>Let’s explore meaningful collaborations and intelligent solutions together.</p>
+  </div>
+
+  <div class="card-grid">
+    <div class="card">
+      <h3>Email</h3>
+      <p>contact@lynxora.ai</p>
+    </div>
+    <div class="card">
+      <h3>Registered Office</h3>
+      <p>Kerala, India</p>
+    </div>
+    <div class="card">
+      <h3>Global Presence</h3>
+      <p>India • Japan</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <h3>Lynxora Technologies Pvt. Ltd</h3>
+    <p>AI • Analytics • Research Collaboration</p>
+  </div>
+  <div>
+    <p>Designed for innovation, research excellence, and global partnerships.</p>
+  </div>
+</footer>
+
+<div class="copyright">
+  © 2026 Lynxora Technologies Pvt. Ltd. All rights reserved.
+</div>
+
+</body>
+</html>
